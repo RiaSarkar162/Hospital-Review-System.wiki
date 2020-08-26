@@ -1,1 +1,1 @@
-link:
+link:https://app.slack.com/client/T018AFT5CKC/C0183PQQ47Q/details/members
