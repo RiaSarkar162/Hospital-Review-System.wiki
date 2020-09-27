@@ -1,6 +1,6 @@
 https://meet.google.com/aua-bpzt-krt
 
-Date/Location: 26.08.2020 at 10:30 p.m. in google meet.
+Date/Location: 20.08.2020 at 10:30 p.m. in google meet.
 
 Attendees: . Ankur Saha, Ria Sarkar, Afshaan Md. Shaan ,Sadman Sakib.
 
