@@ -19,10 +19,10 @@ Decisions:
 
 
 Actions:                          
- Action 	Team Members 	 Deadline                                          
-1.Create Trello          boardRS( Invaite all team member including TA)	            ( 09.08.20  )                       
-2. Create Slack Account 	    AS ( invaite all team mates)                	(09.08.20  )                          
-3. Create  GitHub account 	         All team members	         (  09.08.20    )                         
-4. Functional requirement of SRS 	            AS, A1               	 (31. 07. 20   )                       
-5. Overall Description 	             SS,RS	         (  31.07.20   )                                    
+ Action 	----------Team Members 	------------------ Deadline                                          
+1.Create Trello boards-----------RS( Invaite all team member including TA)   -------- ( 09.08.20  )                       
+2. Create Slack Account 	-----------    AS ( invaite all team mates)       ----------------         	(09.08.20  )                          
+3. Create  GitHub account ------------------	         All team members	 -------------        (  09.08.20    )                         
+4. Functional requirement of SRS 	  -------------          AS, A1               	------------- (31. 07. 20   )                       
+5. Overall Description 	        ---------------     SS,RS	-----------------         (  31.07.20   )                                    
 
