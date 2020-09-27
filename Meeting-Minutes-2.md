@@ -8,7 +8,7 @@ Decisions:
 1. Update Trello board
 2. Share documents and communicate with Slack
 3. We will draw our diagram using luicdchart. 
-4. As documentation tools we use bootstrap. 
+4. As documentation tools we use phpdocumentor. 
 
 Actions:
 Action ----------Team Members ------------------ Deadline
