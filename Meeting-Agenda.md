@@ -1,7 +1,6 @@
 Date/Location: 30.08.2020 at 9:00 p.m. in google meet.
 
-Information Updates/Reminders:                  
-=============================
+Information Updates/Reminders:                      
 * The next 2-3 weeks, we are going to work on a website project.
 * Everyone keep update trello, github and slack.
 
