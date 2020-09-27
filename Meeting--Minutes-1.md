@@ -2,7 +2,10 @@ https://meet.google.com/tnj-nrqm-pfa
 
 
 
- Date/Location: 10.09.2020 at 10:30 p.m. in google meet.
+ Date/Location: 10.09.2020 in google meet.
+
+Start Time : 10:34 p.m
+Stop  time: 10: 51 p.m.
 
 
 
